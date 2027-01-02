@@ -32,7 +32,7 @@ Total: **23,466** lines of code across **98** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 697 · **Forks**: 36 · **Open issues**: 59 · **Contributors**: 4,309
+- **Stars**: 697 · **Forks**: 36 · **Open issues**: 59 · **Contributors**: 4,270
 
 ## Totals (cumulative)
 
@@ -42,12 +42,12 @@ Total: **23,466** lines of code across **98** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-11-02 | 0 | 0 | 3 | 0 | 0 | 0 |
-| 90d | 2026-10-03 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last180d | 2026-07-05 | 0 | 1 | 4 | 0 | 0 | 1 |
-| 360d | 2026-01-06 | 0 | 1 | 4 | 1 | 3 | 4 |
-| last720d | 2025-01-11 | 0 | 1 | 4 | 16 | 17 | 13 |
+| 30d | 2026-12-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-03 | 0 | 0 | 3 | 0 | 0 | 0 |
+| 90d | 2026-10-04 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last180d | 2026-07-06 | 0 | 1 | 4 | 0 | 0 | 1 |
+| 360d | 2026-01-07 | 0 | 1 | 4 | 1 | 3 | 4 |
+| last720d | 2025-01-12 | 0 | 1 | 4 | 16 | 17 | 13 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for LLM2CLIP lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:34:01Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:55:46Z._
